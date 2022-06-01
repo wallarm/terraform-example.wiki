@@ -26,3 +26,11 @@ The provided Terraform code deploys the following network architecture:
 * An ASG managing a cluster of Wallarm filtering nodes. The ASG will use AWS's **User Data** feature to automatically configure new filtering nodes. The implemented provisioning process is mostly following the manual configuration process described on [this page](https://docs.wallarm.com/admin-en/installation-ami-en/).
 * An NLB instance facing the Internet and accepting incoming requests to ports 80/TCP and 443/TCP; the requests are passed to the Wallarm filtering nodes. The NLB instance will not terminate SSL sessions (assuming that the filtering nodes will provide the functionality).
 * An ASG running a sample Wordpress application, and an associated ELB instance. The Wallarm nodes are automatically configured to proxy incoming requests to the DNS name of the Wordpress ELB instance.
+
+## Quick start with Terraform example code
+
+[See the Wiki page](https://github.com/wallarm/terraform-example/wiki/Quick-start-with-Terraform-example-code)
+
+## Description of example Terraform code
+
+[See the Wiki page](https://github.com/wallarm/terraform-example/wiki/Description-of-example-Terraform-code)
