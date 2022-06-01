@@ -1,5 +1,3 @@
-# Deploying Wallarm node using Terraform
-
 Terraform is a tool to describe an infrastructure via configuration files and run a single application or your entire datacenter on the basis of these configuration files. To get more information, please use [Terraform official documentation](https://www.terraform.io/intro/index.html).
 
 Wallarm filtering node can be also deployed via Terraform. These instructions provide an [example of Terraform code](https://github.com/wallarm/terraform-example) which can be easily used to deploy a cluster of Wallarm filtering node in AWS public cloud. The example code deploys a complete set of required AWS resources like VPC, subnets, routing tables, Security Groups, SSH public keys, etc, including a simple Wordpress application to be protected by the Wallarm filtering node.
